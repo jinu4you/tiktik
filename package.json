@@ -1,0 +1,25 @@
+{
+  "name": "tiktik",
+  "version": "1.0.0",
+  "description": "Automate TikTok slideshow marketing — generate images, add text overlays, post via Postiz, track analytics, and iterate on what works.",
+  "scripts": {
+    "onboarding": "node scripts/onboarding.js",
+    "generate": "node scripts/generate-slides.js",
+    "overlay": "node scripts/add-text-overlay.js",
+    "post": "node scripts/post-to-tiktok.js",
+    "analytics": "node scripts/check-analytics.js",
+    "report": "node scripts/daily-report.js",
+    "research": "node scripts/competitor-research.js"
+  },
+  "dependencies": {
+    "canvas": "^2.11.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jinu4you/tiktik"
+  }
+}
